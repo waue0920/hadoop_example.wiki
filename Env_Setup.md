@@ -1,6 +1,6 @@
 #  hadoop_example run on Windows 7 64 bit  
 
-1. ### http://crawlzilla.nchc.org.tw/hadoop/hadoop_lib_workspace.zip
+1. ### download http://crawlzilla.nchc.org.tw/hadoop/hadoop_lib_workspace.zip
 注意：此壓縮檔 bin 內容僅支援 win7 64 bit!
 
 2. ### 將內容解壓縮到 D:\waue\hadoop_lib_workspace 
