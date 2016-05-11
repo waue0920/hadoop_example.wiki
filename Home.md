@@ -1,4 +1,4 @@
-# Welcome to the hadoop_example wiki!
+#  hadoop_example run on Windows 7 64 bit  
 
 1. ### http://crawlzilla.nchc.org.tw/hadoop/hadoop_lib_workspace.zip
 注意：此壓縮檔 bin 內容僅支援 win7 64 bit!
