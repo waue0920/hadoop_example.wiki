@@ -7,8 +7,9 @@
 
 3. ### 設定 path = D:\waue\hadoop_lib_workspace\bin 
 
-4. ### 在 eclipse 建立專案   
-( 省略 :可參考 https://dzone.com/articles/hadoop-basics-creating )
+4. ### 在 eclipse 建立專案  ( 省略 : )
+(    https://dzone.com/articles/hadoop-basics-creating ) <br>
+(    http://www.ilovelanguages.com/IDP/files/French.txt  ) <br>
 
 5. ### Add external jars => D:\waue\hadoop_lib_workspace\lib 
 
