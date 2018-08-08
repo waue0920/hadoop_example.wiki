@@ -1,9 +1,3 @@
-# build hadoop #
+# 參閱 gitbook #
 
-# hadoop example code # 
-
-# intellij # 
-
-
-# Archive #
-## windows7 + Eclipse + hadoop old ##  
+https://waue0920.gitbooks.io/hadoopexample/content/
